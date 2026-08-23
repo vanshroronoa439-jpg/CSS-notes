@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(99, 50, 191);
+}
+h1{
+    color:beige;
+    font-family: Share Tech;
+}
+p{
+    background-color: blanchedalmond;
+    color: darkgrey;
+    font-family: "consolas", sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: cyan dotted underline;
+    font-size: 18px;
+}
+#p3{
+    color:tomato;
+}
+/* use google fonts to look for fonts
+take the link href part from it and put it in your html file head,
+then use its name in style.css file to apply it 
+
+In text decoration you can use different type of lines
+1.)wavy, 2.)dotted or leave it normal, 
+you can also color it just like that */

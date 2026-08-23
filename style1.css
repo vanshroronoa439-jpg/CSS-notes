@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(99, 50, 191);
+}
+h1{
+    color:beige;
+}
+p{
+    background-color: blanchedalmond;
+    color: darkgrey;
+}
+#p3{
+    color:tomato;
+}
+.even{
+    color: black;
+}
+/*This CSS file can be used my multiple html file to style in a certain way
+by linking this file in their head using 
+<link rel="stylesheet" href="style.css">
+
+To target specific elements give them a id in their
+opening tag and use #their id to target them specifically.
+
+You can add diff elements in a class and target them as a group
+as even class from external.html is targeted here
+
+*/
